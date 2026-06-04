@@ -1,84 +1,164 @@
-# Email Generator
+# 🚀 MailCraft AI
 
-This is a [Next.js](https://nextjs.org) project that generates professional emails using AI. The project is bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+MailCraft AI is an AI-powered email generation platform that helps users create professional, personalized, and well-structured emails in seconds. The application leverages Google's Gemini AI model to generate high-quality email content based on user requirements.
 
-## Features
+## ✨ Features
 
-- User authentication (signup, login, logout)
-- Generate professional emails based on user input using AI.
-- Save generated emails to the database
-- Responsive design with Tailwind CSS
-- Utilizes Hugging Face Inference API with Qwen2.5-Coder-32B-Instruct for generating email content
+- 🔐 Secure User Authentication (Signup/Login/Logout)
+- 🤖 AI-Powered Email Generation using Google Gemini
+- 💾 Save Generated Emails to MongoDB
+- 📱 Fully Responsive UI with Tailwind CSS
+- ⚡ Fast API Routes with Next.js
+- 🧠 Dynamic Prompt Engineering for Better Email Quality
+- 🔒 JWT-Based Authentication & Authorization
 
-## Getting Started
+---
 
-First, clone the repository:
+## 🛠️ Tech Stack
+
+### Frontend
+- Next.js 15
+- React
+- Tailwind CSS
+
+### Backend
+- Next.js API Routes
+- Node.js
+
+### Database
+- MongoDB Atlas
+- Mongoose
+
+### AI Integration
+- Google Gemini API
+- LangChain
+
+### Authentication
+- JWT (JSON Web Tokens)
+- Cookies
+
+---
+
+## 📂 Project Structure
 
 ```bash
-git clone https://github.com/gunuHecker/LangChain-Email-Generator.git
-cd LangChain-Email-Generator
+src/
+│
+├── app/
+│   ├── api/
+│   │   ├── users/
+│   │   └── generate-email/
+│   │
+│   ├── login/
+│   ├── signup/
+│   └── generateEmail/
+│
+├── components/
+│
+├── dbConfig/
+│
+├── models/
+│
+└── middleware.js
 ```
 
-Install the dependencies:
+---
+
+## 🚀 Installation
+
+### Clone the Repository
+
+```bash
+git clone https://github.com/suniljakhar5210-glitch/mailcraft-ai.git
+
+cd mailcraft-ai
+```
+
+### Install Dependencies
 
 ```bash
 npm install
 ```
 
-Create a .env file in the root directory and add your environment variables:
+### Configure Environment Variables
 
-```
-MONGO_URI=your_mongodb_uri
-TOKEN_SECRET=your_jwt_secret
-HUGGING_FACE_API_KEY=your_hugging_face_api_key
+Create a `.env.local` file in the root directory:
+
+```env
+MONGO_URI=your_mongodb_connection_string
+
+TOKEN_SECRET=your_secret_key
+
+GOOGLE_API_KEY=your_gemini_api_key
 ```
 
-Run the development server:
+### Run Development Server
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Visit:
 
-## Project Structure
-
-```
-app: Contains the main application components and pages.
-components: Contains reusable React components.
-dbConfig: Contains the database configuration.
-models: Contains the Mongoose models.
-public: Contains static assets.
-.env: Environment variables.
-next.config.mjs: Next.js configuration.
-tailwind.config.mjs: Tailwind CSS configuration.
-postcss.config.mjs: PostCSS configuration.
-eslint.config.mjs: ESLint configuration.
-
-API Endpoints
-POST /api/users/signup: Create a new user.
-POST /api/users/login: Authenticate a user.
-POST /api/users/logout: Logout a user.
-POST /api/generate-email: Generate a professional email using Hugging Face Inference API with Qwen2.5-Coder-32B-Instruct.
+```text
+http://localhost:3000
 ```
 
-## Learn More
+---
 
-To learn more about Next.js, take a look at the following resources:
+## 📸 Application Flow
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+```text
+User Login
+      ↓
+Enter Email Details
+      ↓
+Gemini AI Generates Email
+      ↓
+Email Stored in MongoDB
+      ↓
+Display Generated Email
+```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+---
 
-## Deploy on Vercel
+## 🎯 Future Improvements
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+- Email History Dashboard
+- Multiple Email Tone Selection
+- Copy to Clipboard
+- Download as PDF
+- Cover Letter Generator
+- LinkedIn Message Generator
+- Dark Mode Support
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+---
+
+## 📚 What I Learned
+
+Through this project, I gained hands-on experience with:
+
+- Next.js App Router
+- API Route Development
+- MongoDB Atlas Integration
+- JWT Authentication
+- LangChain Framework
+- Google Gemini API
+- Full Stack Application Development
+- Environment Variable Management
+- AI Application Integration
+
+---
+
+## 👨‍💻 Author
+
+Sunil Jakhar
+
+GitHub:
+https://github.com/suniljakhar5210-glitch
+
+---
+
+## ⭐ Support
+
+If you found this project useful, consider giving it a star.
