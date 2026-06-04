@@ -8,7 +8,7 @@ import { ChatPromptTemplate } from "@langchain/core/prompts";
 
 connect();
 
-const GEMINI_API_KEY = process.env.GEMINI_API_KEY;
+const GEMINI_API_KEY = process.env.GOOGLE_API_KEY;
 
 export async function POST(request) {
   try {
@@ -53,7 +53,7 @@ export async function POST(request) {
 
     // ✅ Use LangChain to call Gemini API (Using `gemini-2.0-flash`)
     const model = new ChatGoogleGenerativeAI({
-      modelName: "gemini-2.0-flash", // ✅ Use the faster model
+      modelName: "gemini-2.5-flash", // ✅ Use the faster model
       apiKey: GEMINI_API_KEY,
       maxOutputTokens: 500,
       // apiVersion: "v1", // ✅ Ensure correct API version
